@@ -2,7 +2,11 @@
 Nonlinear parameter 02
 
 Keyword:
+
 -Edit curve by Chart and mouse
+
 -Edit curve by TstringGrid
 
-<img src="20_05_2026_19_34_54.png" width="200" height="200">
+-Double source in one chart
+
+<img src="20_05_2026_19_34_54.png" width="400" height="400">
