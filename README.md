@@ -1,8 +1,8 @@
-# Nonlinear-parameter-01
-Nonlinear parameter 01
+# Nonlinear-parameter-02
+Nonlinear parameter 02
 
 Keyword:
 -Edit curve by Chart and mouse
 -Edit curve by TstringGrid
 
-<img src="13_05_2026_19_34_53.png" width="600" height="600">
+<img src="SlitterMonitoring01/20_05_2026_19_34_54.png" width="200" height="200">
